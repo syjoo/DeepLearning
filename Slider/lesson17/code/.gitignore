@@ -1,0 +1,13 @@
+data/
+_*
+!__init__.py
+*.onnx
+*.onnx.data
+*.keras
+*.pt2
+runs/
+ckpt*/
+small_files/
+*.npz
+*.pth
+colab_out/

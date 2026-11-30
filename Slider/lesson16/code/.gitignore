@@ -1,0 +1,7 @@
+data/
+_*
+!__init__.py
+*.onnx
+*.onnx.data
+*.keras
+*.pt2
