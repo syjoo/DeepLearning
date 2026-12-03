@@ -2,7 +2,7 @@
 
 | 파일 | 설명 |
 |---|---|
-| `Lesson14_lecture.pptx` / `.pdf` | 강의 슬라이드 64장 (발표자 노트 포함) |
+| `Lesson14_lecture.pptx` / `.pdf` | 강의 슬라이드 66장 (발표자 노트 포함) |
 | `Lesson14_해설집.md` | 초등학생도 이해할 수 있는 해설집 + 3시간 시간표 + 실습 풀이 + 원본 검토 |
 | `code/optim_np.py` | NumPy 옵티마이저 모음: SGD(모멘텀) / Adam(AdamW) / Lion / Adafactor + 학습률 스케줄 |
 | `code/step1_gd_ema.py` | 경사 하강 손계산, 학습률, EMA, 협곡에서 SGD vs 모멘텀 |
