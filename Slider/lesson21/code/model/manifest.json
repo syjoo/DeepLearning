@@ -1,0 +1,20 @@
+{
+  "name": "fashion-mlp",
+  "version": "1.0.0",
+  "created": "2026-12-19T14:49:06+00:00",
+  "arch": "784-128-10 ReLU",
+  "preprocess": "gray, resize 28x28, /255 (밝은 물체 + 검은 배경)",
+  "hyper": {
+    "epochs": 4,
+    "seed": 0,
+    "hidden": 128
+  },
+  "metrics": {
+    "test_acc": 0.8524
+  },
+  "numpy": "2.4.6",
+  "python": "3.11.0rc2",
+  "files": {
+    "weights.npz": "854d4113d38a2312b64bc3a308069474112aa97493454912c4d8c5f9793d3b19"
+  }
+}
